@@ -65,16 +65,18 @@ I build embedded systems end to end: schematics and PCB layout in KiCAD, C/C++ f
 
 ## 🚀 Featured Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| 🐝 **Varroa Mite Excluder** *(capstone, in progress)* | Solar-powered device for beehive entrances. A camera spots bees carrying Varroa mites and a servo trap door diverts them, with no chemicals. Includes a local Wi-Fi dashboard showing bee counts, infections and battery status. | ESP32-S3, C++, computer vision, solar/battery power design |
-| 🏗️ **Wireless Marine Cargo Crane** *(in progress)* | Scaled teleoperated crane with hard real-time safety interlocks driven by limit-switch ISRs, an ESP-NOW handheld remote with a connection watchdog, and a custom 2-layer controller PCB. | FreeRTOS, dual-core ESP32, KiCAD |
-| 🎮 **ESP32 Bluetooth Mouse + Gamepad** *(side project)* | Wireless controller that pairs over BLE as a standard HID device, with no drivers needed. Hold a button to switch between mouse and gamepad mode. It calibrates the joystick at boot and applies a deadzone, debounces buttons without blocking, and reconnects automatically. | ESP32, C++, BLE HID, PlatformIO |
-| 🖥️ **XM23 CPU Emulator** | Emulator for a 16-bit RISC-style CPU, written from scratch in about 4,800 lines of C. It runs the full instruction set, including conditional execution, along with memory-mapped timer, keyboard and screen devices, priority interrupts with nesting and tail-chaining, and fault handling. It includes a configurable cache simulator (direct-mapped or LRU associative, write-through or write-back) and an interactive debugger with breakpoints. | C |
-| 🤖 **Robo Heist Challenge** | Autonomous robot that navigates a secured arena, defeats simulated RFID and laser-tripwire security, and retrieves targets. | C++, Arduino, ultrasonic sensors, encoders |
-| 🌊 **Underwater Coral Monitoring Station** | Waterproof sensor station (temperature, pH, turbidity) with custom PCBs and wireless data logging. | KiCAD, MCU firmware, 3D printing |
-| 📈 **[EKG Earth-Resistance Prediction](https://github.com/KanavTyagi/resistance-temperature-prediction)** | ML model (Random Forest and clustering, 15k+ data points, 85% accuracy) predicting protective-earth resistance of medical devices to IEC 60601. Built at CSIR NPL. | Python, scikit-learn, Seaborn |
-| 🌙 **Lunar Ice Cave Explorer** | Two-part team project. A terminal map builder draws multi-layer cave maps and saves them to a binary record file, with each layer's cells linked inside the file and deleted cells reused. An autonomous rover then loads a map and searches it for ice using recursive backtracking, while managing battery, radiation, a gap-crossing bridge and a spare battery. | C, VT100 terminal graphics |
+Full write-ups with photos, demos and PCB renders are on my portfolio: **[kanavtyagi.github.io](https://kanavtyagi.github.io)**
+
+| Project | What it is | Stack | Links |
+|---|---|---|---|
+| 🐝 **Varroa Mite Excluder** *(capstone, in progress)* | Solar-powered device for beehive entrances. A camera spots bees carrying Varroa mites and a servo trap door diverts them, with no chemicals. Includes a local Wi-Fi dashboard showing bee counts, infections and battery status. | ESP32-S3, C++, computer vision, solar/battery power design | — |
+| 🏗️ **Wireless Marine Cargo Crane** *(in progress)* | Scaled teleoperated crane with hard real-time safety interlocks driven by limit-switch ISRs, an ESP-NOW handheld remote with a connection watchdog, and a custom 2-layer controller PCB. | FreeRTOS, dual-core ESP32, KiCAD | [Code](https://github.com/KanavTyagi/ECED_4404_RTOS_PROJ) · [Write-up](https://kanavtyagi.github.io/projects/crane.html) |
+| 🎮 **ESP32 Bluetooth Mouse + Gamepad** *(side project)* | Wireless controller that pairs over BLE as a standard HID device, with no drivers needed. Hold a button to switch between mouse and gamepad mode. It calibrates the joystick at boot and applies a deadzone, debounces buttons without blocking, and reconnects automatically. | ESP32, C++, BLE HID, PlatformIO | — |
+| 🖥️ **XM23 CPU Emulator** | Emulator for a 16-bit RISC-style CPU, written from scratch in about 4,800 lines of C. It runs the full instruction set, including conditional execution, along with memory-mapped timer, keyboard and screen devices, priority interrupts with nesting and tail-chaining, and fault handling. It includes a configurable cache simulator (direct-mapped or LRU associative, write-through or write-back) and an interactive debugger with breakpoints. | C | [Code](https://github.com/KanavTyagi/CPU-Emulator) · [Write-up](https://kanavtyagi.github.io/projects/xm23.html) |
+| 🤖 **Robo Heist Challenge** | Autonomous robot that navigates a secured arena, defeats simulated RFID and laser-tripwire security, and retrieves targets. | C++, Arduino, ultrasonic sensors, encoders | [Code](https://github.com/KanavTyagi/Robo_Heist) · [Write-up](https://kanavtyagi.github.io/projects/robo-heist.html) |
+| 🌊 **Underwater Coral Monitoring Station** | Waterproof sensor station (temperature, pH, turbidity) with custom PCBs and wireless data logging. | KiCAD, MCU firmware, 3D printing | [Write-up](https://kanavtyagi.github.io/projects/coral.html) |
+| 📈 **EKG Earth-Resistance Prediction** | ML model (Random Forest and clustering, 15k+ data points, 85% accuracy) predicting protective-earth resistance of medical devices to IEC 60601. Built at CSIR NPL. | Python, scikit-learn, Seaborn | — |
+| 🌙 **Lunar Ice Cave Explorer** | Two-part team project. A terminal map builder draws multi-layer cave maps and saves them to a binary record file, with each layer's cells linked inside the file and deleted cells reused. An autonomous rover then loads a map and searches it for ice using recursive backtracking, while managing battery, radiation, a gap-crossing bridge and a spare battery. | C, VT100 terminal graphics | [Code](https://github.com/KanavTyagi/Lunar-Ice-Cave-Explorer) · [Write-up](https://kanavtyagi.github.io/projects/lice.html) |
 
 ---
 
@@ -88,6 +90,8 @@ I build embedded systems end to end: schematics and PCB layout in KiCAD, C/C++ f
 ---
 
 ## 📫 Get in Touch
+
+[![Portfolio](https://img.shields.io/badge/Portfolio-kanavtyagi.github.io-1532c4?style=flat&logo=githubpages&logoColor=white)](https://kanavtyagi.github.io)
 
 [![Email](https://img.shields.io/badge/Email-Kanav.tyagi%40dal.ca-D14836?style=flat&logo=gmail&logoColor=white)](mailto:Kanav.tyagi@dal.ca)
 <!-- Add your LinkedIn: replace YOUR-HANDLE below and uncomment
